@@ -42,4 +42,7 @@ This repository contains **zero Nintendo binaries, keys, firmware, fonts, images
 ## Support
 
 - Bitcoin: `bc1q4a3lqcg87rvw7vxulausdqhhuwkwwa6w6v4mxx`
+- **Ethereum & EVM (ETH / USDC / USDT):** `0x9148A3340B89ACB3EB3d17CCCDf2758A746E0991`
+- **Solana (SOL / USDC-SOL):** `EcfjgTCw24U3YLVdt631bZy2E9KjxzZzEE5ua3HiYajA`
+- **Litecoin (LTC, Native SegWit):** `ltc1q4h33r6favcstm4y3ckz6us066qk5vvuc0vd36z`
 - VitaDB profile: [PiSCES](https://www.rinnegatamante.eu/vitadb/#/user/PiSCES)
