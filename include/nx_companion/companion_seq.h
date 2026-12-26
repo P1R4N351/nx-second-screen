@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 /* Deterministic, zero-allocation fail-closed button/melody sequencer for
    second-screen triggered musical notes and short input chains. */
 #ifndef NX_COMPANION_SEQ_H

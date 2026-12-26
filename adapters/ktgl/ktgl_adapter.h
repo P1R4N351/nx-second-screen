@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: MIT
-/* Clean-room MIT KTGL adapter scaffold for Hyrule Warriors: Age of Imprisonment
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+/* Clean-room KTGL adapter scaffold for Hyrule Warriors: Age of Imprisonment
    (04003F40232DE000, v196608) and Hyrule Warriors: Age of Calamity (01002B00111A2000).
    Provides verified build-ID gating, movie dim latch, and autosave gate signals. */
 #ifndef NX_KTGL_ADAPTER_H

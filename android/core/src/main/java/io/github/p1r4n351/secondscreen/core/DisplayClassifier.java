@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 package io.github.p1r4n351.secondscreen.core;
 
 /** Classifies Android Display descriptors without relying on device brand names. */

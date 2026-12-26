@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 /* Narrow second-screen action waist (W-A): zero-allocation bounded ring for
    frame-end guarded actions submitted from the second screen UI. */
 #ifndef NX_COMPANION_VERBS_H

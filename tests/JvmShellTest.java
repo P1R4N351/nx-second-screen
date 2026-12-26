@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 import io.github.p1r4n351.secondscreen.core.AmoledBurnInGuard;
 import io.github.p1r4n351.secondscreen.core.CompanionStateWords;
 import io.github.p1r4n351.secondscreen.core.DisplayClassifier;

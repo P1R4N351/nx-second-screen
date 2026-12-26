@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 /* Unit tests for CompanionState v1/v2 layout, hold latches, and write-gate precedence. */
 #include "nx_companion/companion_state.h"
 #include <stdio.h>

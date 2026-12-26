@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 /* Unit tests for fail-closed button/melody sequencer (companion_seq.h). */
 #include "nx_companion/companion_seq.h"
 #include "oot_sw2/oot_sw2_catalog.h"

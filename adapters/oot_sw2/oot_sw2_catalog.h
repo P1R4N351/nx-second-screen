@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: MIT
-/* Clean-room MIT metadata catalog for Switch 2 Ocarina of Time (0400486024DEC000):
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+/* Clean-room metadata catalog for Switch 2 Ocarina of Time (0400486024DEC000):
    12 Ocarina melodies, Switch 2 Normal/Classic note bindings, bottle contents,
    and internal scene ID -> display title + dungeon small-key index mapping. */
 #ifndef NX_OOT_SW2_CATALOG_H

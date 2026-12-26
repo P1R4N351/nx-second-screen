@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 // Host unit tests for adapters/ktgl/ktgl_companion.h.
 #include "ktgl/ktgl_companion.h"
 #include <assert.h>

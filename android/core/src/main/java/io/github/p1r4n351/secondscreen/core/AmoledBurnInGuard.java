@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 package io.github.p1r4n351.secondscreen.core;
 
 /** Bounded 1-pixel AMOLED burn-in pixel orbit and idle dim/off policy. */

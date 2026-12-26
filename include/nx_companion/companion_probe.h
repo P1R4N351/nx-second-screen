@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 /* Narrow second-screen runtime probe waist (W-R): bounded read-only guest
    memory primitives, MurmurHash3_x86_32, and Project Owl GameDataMgr helpers. */
 #ifndef NX_COMPANION_PROBE_H

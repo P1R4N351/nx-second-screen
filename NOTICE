@@ -1,0 +1,12 @@
+nx-second-screen
+Copyright (c) 2026 P1R4N351
+
+Required Notice: Copyright (c) 2026 P1R4N351 (https://github.com/P1R4N351/nx-second-screen)
+
+Code is licensed under the PolyForm Noncommercial License 1.0.0; see LICENSE.
+Documentation is licensed under CC BY-NC-SA 4.0.
+
+The memory offsets and hash keys in adapters/oot_sw2/ were taken from four
+MIT-licensed projects: NaviScout, OOT-SW2SE, Links-Toolbox and BananaNative.
+They stay under those projects' own terms, and no rights in them are claimed
+here.

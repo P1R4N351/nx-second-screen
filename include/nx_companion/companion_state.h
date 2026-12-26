@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 /* Narrow second-screen waist (W-S): append-only numeric game state shared
    between per-game native adapters and UI/LED consumers above them. */
 #ifndef NX_COMPANION_STATE_H

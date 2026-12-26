@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 package io.github.p1r4n351.secondscreen.core;
 
 /** Decodes native CompanionState long[] word arrays across v1 (8 words) and v2 (13 words). */

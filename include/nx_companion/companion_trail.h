@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 /* Zero-allocation 3D spatial breadcrumb trail, elevation-band classifier,
    and 8-slot session waypoint radar projection for second-screen companions. */
 #ifndef NX_COMPANION_TRAIL_H

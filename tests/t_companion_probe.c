@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 /* Unit tests for MurmurHash3_x86_32, NxGuestMem bounds, Project Owl GameDataMgr,
-   and clean-room MIT OoT/KTGL adapters using synthetic guest memory. */
+   and clean-room OoT/KTGL adapters using synthetic guest memory. */
 #include "nx_companion/companion_probe.h"
 #include "ktgl/ktgl_adapter.h"
 #include "oot_sw2/oot_sw2_adapter.h"

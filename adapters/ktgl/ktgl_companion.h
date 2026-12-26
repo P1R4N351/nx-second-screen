@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 // Clean-room KTGL Warriors companion engine (Age of Calamity + Age of Imprisonment).
 // Tracks engine/save/movie state, 3D inertial trail, tactical pins, and write-safe chords.
 #ifndef NX_KTGL_COMPANION_H

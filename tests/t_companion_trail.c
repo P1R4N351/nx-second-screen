@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 /* Unit tests for 3D spatial breadcrumb ring, elevation bands, scene reset,
    waypoint pins, and North-Up / Heading-Up radar projection. */
 #include "nx_companion/companion_trail.h"

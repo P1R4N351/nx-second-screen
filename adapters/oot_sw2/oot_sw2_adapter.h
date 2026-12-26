@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: MIT
-/* Clean-room MIT adapter for Switch 2 Ocarina of Time (0400486024DEC000, v131072).
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+/* Clean-room adapter for Switch 2 Ocarina of Time (0400486024DEC000, v131072).
    Offsets and MurmurHash3_x86_32 keys trace solely to MIT sources: NaviScout,
    OOT-SW2SE, Links-Toolbox, and BananaNative (E0F3CCFAF50065AE). Zero GPL code. */
 #ifndef NX_OOT_SW2_ADAPTER_H

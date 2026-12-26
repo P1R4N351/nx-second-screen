@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 /* Unit tests for CompanionVerbQueue bounded ring and fail-closed write gating. */
 #include "nx_companion/companion_verbs.h"
 #include <stdio.h>

@@ -1,5 +1,5 @@
-# SPDX-License-Identifier: MIT
-"""Verify SPDX MIT headers, accidental local-path/secret leaks, and make test."""
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+"""Verify SPDX headers, accidental local-path/secret leaks, and make test."""
 import re
 import subprocess
 import sys
@@ -25,7 +25,7 @@ def collect_files(root):
 
 
 def check_spdx(files):
-    """Require SPDX-License-Identifier: MIT in every source file header."""
+    """Require SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 in every source file header."""
     assert isinstance(files, list), "files must be a list"
     assert len(files) <= 512, "Unexpected file list size"
     bad = []
@@ -33,7 +33,7 @@ def check_spdx(files):
         if p.suffix not in CODE_SUFFIXES:
             continue
         head = p.read_text(encoding="utf-8", errors="replace")[:512]
-        if "SPDX-License-Identifier: MIT" not in head:
+        if "SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0" not in head:
             bad.append(str(p.relative_to(ROOT)))
     return bad
 
@@ -60,7 +60,7 @@ def main():
     assert len(files) > 0, "No repository files found"
     bad_spdx = check_spdx(files)
     if bad_spdx:
-        print("Missing MIT SPDX header:", bad_spdx, file=sys.stderr)
+        print("Missing SPDX header:", bad_spdx, file=sys.stderr)
         return 1
     leaks = check_paths_and_tokens(files)
     if leaks:

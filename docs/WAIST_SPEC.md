@@ -1,13 +1,13 @@
-# Second-Screen Waist Specification (`v0.3.0`, MIT)
+# Second-Screen Waist Specification (`v0.3.0`)
 
 ## 1. Layering and License Boundary
 
-Switch 1 dual-screen companion frameworks (`igawa6/eden-duo`, `igawa6/eden-duo-companions`, `igawa6/peanuts-native`) are `GPL-3.0-or-later`. Permissioned MIT Switch/Switch 2 native ports such as `moceure/BananaNative`, `AurelioB/totk-android`, `P1R4N351/oot-android`, and `P1R4N351/hwaoi-android` require a clean-room MIT interface so they can embed secondary-display telemetry and per-game readers without changing host licensing.
+Switch 1 dual-screen companion frameworks (`igawa6/eden-duo`, `igawa6/eden-duo-companions`, `igawa6/peanuts-native`) are `GPL-3.0-or-later`. Permissioned MIT Switch/Switch 2 native ports such as `moceure/BananaNative`, `AurelioB/totk-android`, `P1R4N351/oot-android`, and `P1R4N351/hwaoi-android` need a clean-room interface, free of GPL code, so they can embed secondary-display telemetry and per-game readers. From 2026-12-26 this code is under PolyForm Noncommercial 1.0.0, so a host that embeds it may not be sold; 0.3.0 and earlier stay MIT.
 
 ```
   Consumers    Java Presentation shell ─ Core display/burn-in/ring ─ Telemetry / controls / HUD
                                ▲ CompanionStateWords (JNI long[8] or long[13])
-  ═══════════ MIT Waist (include/nx_companion/) ═════════════════════════════════════════════════
+  ═══════════ Waist (include/nx_companion/) ═════════════════════════════════════════════════════
     W-S        companion_state.h   Numeric state words, hold latch, write-gate precedence
     W-A        companion_verbs.h   Bounded 8-slot request/result ring drained at frame-end
     W-R        companion_probe.h   Read-only [lo, hi) guest probe, MurmurHash3, GameDataMgr
